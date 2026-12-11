@@ -1,2 +1,11 @@
-# Agentic-AI-AGENTIC-AI-LEARNING-
-PROBLEMS SOLVING IN PYTHON 
+# Agentic AI Learning
+
+Learning Agentic AI by solving problems and building small agents.
+
+## What I am learning
+- How AI agents think and plan
+- How agents take actions
+- Building simple agents in Python
+
+## Projects
+- Simple Agentic AI Agent
