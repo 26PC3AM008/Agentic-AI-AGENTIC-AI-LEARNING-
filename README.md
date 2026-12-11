@@ -8,4 +8,4 @@ Learning Agentic AI by solving problems and building small agents.
 - Building simple agents in Python
 
 ## Projects
-- Simple Agentic AI Agent
+- Simple Agentic AI Agent - agentic.py
